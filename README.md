@@ -1,3 +1,8 @@
+[![make.fun](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
+[![rank](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/2028107652-maker/makefun-machine-written-warning-labels/rank.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
+[![reward](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/2028107652-maker/makefun-machine-written-warning-labels/reward.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
+[![make.fun](https://make.fun/badge/makefun.svg)](https://make.fun/)
+
 # Machine-Written Warning Labels, One Line Each
 
 [![make.fun competition](https://make.fun/api/competitions/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/badge.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
